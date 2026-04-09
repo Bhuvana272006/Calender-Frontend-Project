@@ -1,22 +1,38 @@
-📅 Interactive Calendar Frontend
-🚀 Overview
+# 📅 Interactive Calendar Frontend
 
-This project is a modern, interactive calendar component built using React + TypeScript + Vite.
-It focuses purely on frontend development, showcasing UI/UX design, responsiveness, and dynamic event-based visuals.
+A modern and interactive **calendar UI application** built using **React + TypeScript + Vite**, focusing purely on frontend development, UI/UX design, and responsiveness.
 
-✨ Features
-📆 Monthly Calendar View
-🎨 Dynamic Event-Based Themes (festivals & special days)
-🖱️ Interactive Date Selection
-📝 Notes / Event Highlighting
-📱 Fully Responsive Design (Mobile + Desktop)
-🎯 Clean and Minimal UI
-🛠️ Tech Stack
-⚛️ React
-🟦 TypeScript
-⚡ Vite
-🎨 CSS / Tailwind (if used)
-📂 Project Structure
+---
+
+## 🚀 Overview
+
+This project showcases a beautifully designed calendar interface with dynamic visuals and interactive features. It is a **frontend-only project**, emphasizing clean design, usability, and responsiveness across devices.
+
+---
+
+## ✨ Features
+
+* 📆 Monthly Calendar View
+* 🎨 Dynamic Event-Based Themes (festivals & special days)
+* 🖱️ Interactive Date Selection
+* 📝 Notes / Event Highlighting
+* 📱 Fully Responsive Design (Mobile + Desktop)
+* 🎯 Clean and Minimal UI
+
+---
+
+## 🛠️ Tech Stack
+
+* ⚛️ React
+* 🟦 TypeScript
+* ⚡ Vite
+* 🎨 CSS / Tailwind CSS (if used)
+
+---
+
+## 📂 Project Structure
+
+```
 Calender-Frontend-Project/
 │
 ├── src/
@@ -29,38 +45,81 @@ Calender-Frontend-Project/
 ├── index.html
 ├── package.json
 └── README.md
-💡 Key Highlights
-Built using modern frontend tools (React + Vite)
-Focus on UI/UX and responsiveness
-No backend or database (frontend-only project)
-Creative event-based calendar design
-🎨 UI Concept
+```
 
-Each month includes:
+---
 
-A hero image
-A calendar grid
-Visual representation of events (e.g., festivals, special days)
-▶️ How to Run
-Clone the repository:
-git clone https://github.com/Bhuvana272006/Calender-Frontend-Project.git
-Navigate to the project:
-cd Calender-Frontend-Project
-Install dependencies:
-npm install
-Run the project:
-npm run dev
-Open in browser:
-http://localhost:5173
-🌟 Future Enhancements
-Add backend for storing events
-User authentication
-Drag & drop event scheduling
-API integration
-👩‍💻 Author
+## 🎨 UI Concept
 
-Bhuvana Pilla
+Each month in the calendar includes:
 
-⭐ Support
+* 🌄 A **hero image**
+* 📅 A structured **calendar grid**
+* 🎉 Visual representation of **events, festivals, and special days**
 
-If you like this project, consider giving it a ⭐ on GitHub!
+---
+
+## ▶️ How to Run the Project
+
+1. Clone the repository
+
+   ```
+   git clone https://github.com/Bhuvana272006/Calender-Frontend-Project.git
+   ```
+
+2. Navigate to the project folder
+
+   ```
+   cd Calender-Frontend-Project
+   ```
+
+3. Install dependencies
+
+   ```
+   npm install
+   ```
+
+4. Run the development server
+
+   ```
+   npm run dev
+   ```
+
+5. Open in browser
+
+   ```
+   http://localhost:5173
+   ```
+
+---
+
+## 💡 Key Highlights
+
+* Built using **modern frontend tools (React + Vite)**
+* Strong focus on **UI/UX and responsiveness**
+* No backend or database (frontend-only project)
+* Creative and visually appealing **event-based calendar design**
+
+---
+
+## 🔮 Future Enhancements
+
+* 🔐 Add user authentication
+* 💾 Backend integration for storing events
+* 🖱️ Drag & drop event scheduling
+* 🌐 API integration for real-time events
+
+---
+
+## 👩‍💻 Author
+
+**Bhuvana Pilla**
+
+---
+
+## ⭐ Support
+
+If you like this project, please consider giving it a ⭐ on GitHub — it really helps!
+
+---
+
