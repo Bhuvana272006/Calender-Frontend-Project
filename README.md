@@ -1,50 +1,66 @@
-# React + TypeScript + Vite
+📅 Interactive Calendar Frontend
+🚀 Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a modern, interactive calendar component built using React + TypeScript + Vite.
+It focuses purely on frontend development, showcasing UI/UX design, responsiveness, and dynamic event-based visuals.
 
-Currently, two official plugins are available:
+✨ Features
+📆 Monthly Calendar View
+🎨 Dynamic Event-Based Themes (festivals & special days)
+🖱️ Interactive Date Selection
+📝 Notes / Event Highlighting
+📱 Fully Responsive Design (Mobile + Desktop)
+🎯 Clean and Minimal UI
+🛠️ Tech Stack
+⚛️ React
+🟦 TypeScript
+⚡ Vite
+🎨 CSS / Tailwind (if used)
+📂 Project Structure
+Calender-Frontend-Project/
+│
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── public/
+├── index.html
+├── package.json
+└── README.md
+💡 Key Highlights
+Built using modern frontend tools (React + Vite)
+Focus on UI/UX and responsiveness
+No backend or database (frontend-only project)
+Creative event-based calendar design
+🎨 UI Concept
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Each month includes:
 
-## Expanding the ESLint configuration
+A hero image
+A calendar grid
+Visual representation of events (e.g., festivals, special days)
+▶️ How to Run
+Clone the repository:
+git clone https://github.com/Bhuvana272006/Calender-Frontend-Project.git
+Navigate to the project:
+cd Calender-Frontend-Project
+Install dependencies:
+npm install
+Run the project:
+npm run dev
+Open in browser:
+http://localhost:5173
+🌟 Future Enhancements
+Add backend for storing events
+User authentication
+Drag & drop event scheduling
+API integration
+👩‍💻 Author
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+Bhuvana Pilla
 
-- Configure the top-level `parserOptions` property like this:
+⭐ Support
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
-
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
-
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+If you like this project, consider giving it a ⭐ on GitHub!
